@@ -120,15 +120,21 @@ export const DATA = {
 					href: 'https://petsymposium.org/popets/2026/popets-2026-0082.php'
 				},
 				{
-					title: 'Best Student Paper Award (Runner-Up)',
-					icon: Trophy,
-					href: 'https://petsymposium.org/2026/student-paper-award.php'
+					title: 'Slides',
+					icon: Presentation,
+					href: './PETS-EXADPRINTER-180.pdf'
 				},
 				{
 					title: 'Video',
 					icon: Video,
 					href: 'https://youtu.be/nkS-VflYcpY?si=sZR3UjRn-craXwSQ/'
 				},
+				{
+					title: 'Best Student Paper Award (Runner-Up)',
+					icon: Trophy,
+					href: 'https://petsymposium.org/2026/student-paper-award.php'
+				},
+				
 			]
 		},
 		{
@@ -143,7 +149,7 @@ export const DATA = {
 				},
 				{
 					title: 'Slides',
-					icon: Paperclip,
+					icon: Presentation,
 					href: './WPES-Slides.pptx-1.pdf'
 				},
 			]
@@ -168,7 +174,7 @@ export const DATA = {
 			degree: 'On the Internet, Nobody Knows You\'re an LLM Bot: Unmasking Web Agents with Multi-Layer Fingerprinting',
 			links: [
 				{
-					title: 'Link to paper',
+					title: 'Paper',
 					icon: Paperclip,
 					href: 'https://arxiv.org/abs/2606.30119'
 				}
