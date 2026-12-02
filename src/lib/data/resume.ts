@@ -1,4 +1,4 @@
-import { Github, Gitlab, Globe, HomeIcon, Paperclip, Smartphone, Trophy } from 'lucide-svelte';
+import { Github, Gitlab, Globe, HomeIcon, Paperclip, Smartphone, Trophy, Video, Presentation } from 'lucide-svelte';
 // Navbar Icons
 import GithubSvg from '$lib/imgs/github.svg';
 import GithubDarkSvg from '$lib/imgs/github-dark.svg';
@@ -115,14 +115,19 @@ export const DATA = {
 			degree: 'EXADPrinter: Semi-Exhaustive Permissionless Device Fingerprinting Within the Android Ecosystem',
 			links: [
 				{
-					title: 'Link to paper',
+					title: 'Paper',
 					icon: Paperclip,
-					href: 'https://hal.science/hal-05585898'
+					href: 'https://petsymposium.org/popets/2026/popets-2026-0082.php'
 				},
 				{
 					title: 'Best Student Paper Award (Runner-Up)',
 					icon: Trophy,
 					href: 'https://petsymposium.org/2026/student-paper-award.php'
+				},
+				{
+					title: 'Video',
+					icon: Video,
+					href: 'https://youtu.be/nkS-VflYcpY?si=sZR3UjRn-craXwSQ/'
 				},
 			]
 		},
@@ -131,6 +136,16 @@ export const DATA = {
 			description: 'the 25th Workshop on Privacy in the Electronic Society (WPES) - The Hagues 2026',
 			degree: 'From Permissionless to Permission-Based Fingerprinting: Quantifying the Impact of Android Permissions on Device Fingerprinting',
 			links: [
+				{
+					title: 'Paper',
+					icon: Paperclip,
+					href: 'https://dl.acm.org/doi/abs/10.1145/3847192.3847378'
+				},
+				{
+					title: 'Slides',
+					icon: Paperclip,
+					href: './WPES-Slides.pptx-1.pdf'
+				},
 			]
 		},
 		{
@@ -139,7 +154,7 @@ export const DATA = {
 			degree: 'Automatic Human Resources Ontology Generation from the Data of an E-Recruitment Platform',
 			links: [
 				{
-					title: 'Link to paper',
+					title: 'Paper',
 					icon: Paperclip,
 					href: 'https://link.springer.com/chapter/10.1007/978-3-030-71903-6_10'
 				},
